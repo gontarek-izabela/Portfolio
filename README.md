@@ -32,6 +32,10 @@ Before QA: 8 years of project management in civil engineering.
 
 ## Projects
 
+### SQL database: music listening tracker
+
+A [SQLite database](sql-music-database/) that tracks which albums I have really listened to and turns track ranks into album ratings. I designed the schema and wrote the queries, views and trigger as my final project for CS50's Introduction to Databases with SQL.
+
 ### API testing
 
 - **Simple Books API**: a [Postman collection](https://drive.google.com/file/d/1aR60rCjuGT0ZkqN3JseNx5vHDyI4XKFc/view?usp=sharing) covering the full order flow, from authentication to deleting an order. It includes negative cases (out-of-stock book, invalid order ID) and passes data between requests.
@@ -55,15 +59,15 @@ Before QA: 8 years of project management in civil engineering.
 
 ## Certifications and education
 
-- ISTQB Testing with Generative AI (CT-GenAI)
-- Trusted Tester, U.S. Department of Homeland Security (2022)
-- ISTQB Certified Tester Foundation Level (2021)
-- Professional Scrum Master I, Scrum.org (2021)
-- PRINCE2 Foundation, APMG International (2016)
-- Project Management Professional (PMP), PMI (2018–2024, expired)
+- ISTQB Testing with Generative AI, CT-GenAI (2026)
 - CS50's Introduction to Databases with SQL, HarvardX (2025)
-- Postgraduate studies in Project Management, Warsaw School of Economics
-- MSc in Civil Engineering, Gdansk University of Technology
+- Trusted Tester, U.S. Department of Homeland Security (2022)
+- Professional Scrum Master I, Scrum.org (2021)
+- ISTQB Certified Tester Foundation Level (2021)
+- Project Management Professional, PMP, PMI (2018–2024, expired)
+- PRINCE2 Foundation, APMG International (2016)
+- Postgraduate studies in Project Management, Warsaw School of Economics (2015)
+- MSc in Civil Engineering, Gdansk University of Technology (2004–2009)
 
 ## Early projects
 
